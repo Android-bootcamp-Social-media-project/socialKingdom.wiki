@@ -1,10 +1,11 @@
-# **Welcome to SocialKingdome wiki**
+# **Welcome to SocialKingdom wiki**
+
+**We inspire to open communication between people with no limits**
 
 ![](https://github.com/Android-bootcamp-Social-media-project/socialKingdom/blob/master/wiki_images/SocialKing.png)
 
 
 
-**The application is social networking that allows:**
 
 # Home Page
 ## User is allowed to navigate the home page without being signed in. but in order to add new post, add a comment, or like a post the user must be signed in 
