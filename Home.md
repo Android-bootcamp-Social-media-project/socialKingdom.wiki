@@ -9,4 +9,3 @@ The application is social networking that allows:
 
 by registering the user on the application page
 
-![](https://github.com/Android-bootcamp-Social-media-project/socialKingdom/upload/master/wiki_images)
